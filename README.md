@@ -2,7 +2,7 @@
 
 A modern, interactive portfolio website built with Next.js,
 
-https://github.com/himanshu8443/3D-Portfolio/assets/99420590/6f11c9db-5f32-41e8-94f9-cbf52be8553e
+https://github.com/Rohithkumar-k/Portfolio
 
 ## Tech Stack
 
@@ -25,7 +25,7 @@ Before you begin, ensure you have the following installed:
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/himanshu8443/Portfolio.git
+git clone https://github.com/Rohithkumar-k/Portfolio.git
 cd portfolio
 ```
 

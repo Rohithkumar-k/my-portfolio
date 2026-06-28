@@ -37,10 +37,11 @@ import {
   trpc,
   postgresql,
   initialLetterLogo,
+  github,
 } from "../assets";
 
 const initialLetterIcon = initialLetterLogo;
-const remainingLetters = "imanshu";
+const remainingLetters = "ohithkumar";
 
 export const navLinks = [
   {
@@ -48,12 +49,24 @@ export const navLinks = [
     title: "About",
   },
   {
-    id: "work",
-    title: "Work",
+    id: "education",
+    title: "Education",
   },
   {
     id: "skills",
     title: "Skills",
+  },
+  {
+    id: "projects",
+    title: "Projects",
+  },
+  {
+    id: "experience",
+    title: "Experience",
+  },
+  {
+    id: "achievements",
+    title: "Achievements",
   },
   {
     id: "contact",
@@ -63,73 +76,23 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Frontend Developer",
+    title: "Software Developer",
     icon: web,
   },
   {
-    title: "Backend Developer",
+    title: "Frontend Developer",
     icon: mobile,
   },
-  {
-    title: "Mobile Developer",
-    icon: backend,
-  },
-  // {
-  //   title: "Creator",
-  //   icon: creator,
-  // },
 ];
 
 const technologies = [
   {
-    name: "React JS",
-    icon: reactjs,
-    position: [0, 0, 0],
-  },
-  {
-    name: "Next JS",
-    icon: nextjs,
-    position: [2, 0, 0],
-  },
-  {
-    name: "Express JS",
-    icon: express,
+    name: "Java",
+    icon: java,
   },
   {
     name: "JavaScript",
     icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "PostgreSQL",
-    icon: postgresql,
-  },
-  // {
-  //   name: "Three JS",
-  //   icon: threejs,
-  // },
-  {
-    name: "git",
-    icon: git,
   },
   {
     name: "HTML 5",
@@ -139,246 +102,283 @@ const technologies = [
     name: "CSS 3",
     icon: css,
   },
-  // {
-  //   name: "Java",
-  //   icon: java,
-  // },
-  // {
-  //   name: "JWT",
-  //   icon: jwt,
-  // },
-  // {
-  //   name: "NextAuth",
-  //   icon: nextauth,
-  // },
-  // {
-  //   name: "figma",
-  //   icon: figma,
-  // },
   {
-    name: "docker",
-    icon: docker,
+    name: "PostgreSQL",
+    icon: postgresql,
   },
   {
-    name: "NestJS",
-    icon: nestjs,
+    name: "git",
+    icon: git,
   },
-  { name: "React Native", icon: reactNative },
-  { name: "Prisma", icon: prisma },
-  { name: "tRPC", icon: trpc },
+  {
+    name: "GitHub",
+    icon: github,
+  },
 ];
 
 const projects = [
   {
-    name: "Vega",
+    name: "Third Eye AI for Blind",
     description:
-      "A media streaming app for mobile with 1000+ GitHub stars, 400,000+ downloads, and 1300+ community members.",
+      "An AI-powered smart walking stick designed to assist visually impaired individuals by detecting obstacles and recognizing objects in their surroundings, enhancing mobility and safety.",
     features: [
-      "Stream media from community-created extension providers.",
-      "Show Movies/Series info and rating.",
-      "Add to watchList option.",
-      "Background Downloader.",
+      "Obstacle detection using ultrasonic sensors.",
+      "Vibration-based alerts for navigation assistance.",
+      "AI-powered object detection and recognition.",
+      "Mobile connectivity for real-time monitoring.",
+      "Improved accessibility and independence for visually impaired users.",
     ],
     tags: [
       {
-        name: "react-native",
+        name: "Artificial Intelligence",
         color: "blue-text-gradient",
       },
       {
-        name: "typescript",
+        name: "IoT",
         color: "green-text-gradient",
       },
       {
-        name: "zustand",
+        name: "Ultrasonic Sensors",
         color: "pink-text-gradient",
       },
       {
-        name: "expo",
+        name: "Mobile Connectivity",
         color: "orange-text-gradient",
       },
-      {
-        name: "nativewind",
-        color: "purple-text-gradient",
-      },
     ],
-    image: vega,
-    source_code_link: "https://github.com/Zenda-Cross/vega-app",
-    live_link: "https://github.com/Zenda-Cross/vega-app",
+    image: "/project1.png",
+    source_code_link: "#",
+    live_link: "https://vision-bridge-app.lovable.app",
   },
   {
-    name: "Hayasaka",
+    name: "API Integration Web Application",
     description:
-      "A dynamic full-stack music streaming web application with Next.js 13 and MongoDB.",
+      "A responsive web application that fetches and displays real-time data from a public API.",
     features: [
-      "User authentication using NextAuth.js with JWT and OAuth providers.",
-      "Play, pause, skip, and control the playback of songs.",
-      "Users can Create, update and delete their own playlists and Add songs to favorites.",
-      "Swipe and touch gestures for touch-responsive devices.",
-      "PWA (Progressive Web App) support. ",
+      "Developed a responsive web application fetching real-time data.",
+      "Integrated API requests using the modern JavaScript Fetch API.",
+      "Dynamically rendered live data such as weather and news information.",
+      "Implemented robust error handling and responsive UI for better user experience.",
     ],
     tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "nextjs",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "nextauth",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "redux",
-        color: "green-text-gradient",
-      },
+      { name: "JavaScript", color: "blue-text-gradient" },
+      { name: "REST API", color: "green-text-gradient" },
+      { name: "HTML/CSS", color: "pink-text-gradient" },
     ],
-    image: carrent,
-    source_code_link: "https://github.com/himanshu8443/hayasaka",
-    live_link: "https://hayasaka.vercel.app/",
+    image: "/pro1.png",
+    source_code_link: "#",
+    live_link: "https://data-fetcher-folio.lovable.app",
   },
   {
-    name: "InkSync",
+    name: "Real-Time Chat Application",
     description:
-      "A real-time collaborative whiteboard web application built with NextJs, Express, and Socket.io.",
+      "A real-time chat platform supporting instant messaging and multiple concurrent users.",
     features: [
-      "Users can create a room and invite others to join the room using a unique room code.",
-      "Users can draw on the whiteboard and the changes will be reflected in real-time to all the users in the room.",
-      "Save and load whiteboard sessions.",
+      "Built a real-time chat application with full frontend and backend integration.",
+      "Implemented instant message exchange using WebSocket/Socket.IO technology.",
+      "Supported multiple users communicating simultaneously without latency.",
+      "Designed a highly responsive and interactive chat interface.",
     ],
     tags: [
-      {
-        name: "NextJs",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "ExpressJs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Socket.io",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "Tailwind",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "NodeJs",
-        color: "blue-text-gradient",
-      },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "Socket.IO", color: "blue-text-gradient" },
+      { name: "JavaScript", color: "pink-text-gradient" },
     ],
-    image: inkSync,
-    source_code_link: "https://github.com/himanshu8443/InkSync",
-    live_link: "https://inksynk.vercel.app/",
+    image: "/pro2.png",
+    source_code_link: "#",
+    live_link: "https://chat-express-room.lovable.app",
   },
   {
-    name: "Social Sphere",
+    name: "Collaborative Document Editor",
     description:
-      "A full-stack social media application with user authentication, infinite scroll, and image and video uploads.",
+      "A real-time collaborative editor allowing multiple users to seamlessly edit documents simultaneously.",
     features: [
-      "User authentication using JWT and OAuth providers.",
-      "Infinite scroll for posts.",
-      "Image and video uploads.",
-      "Like, comment, and share posts.",
-      "Follow and unfollow users.",
-      "Dark mode support.",
+      "Developed a collaborative document editor allowing live multi-user editing.",
+      "Built a dynamic and highly responsive user interface using React.js.",
+      "Implemented robust backend services with Node.js, storing data in MongoDB.",
+      "Enabled instant live synchronization of document changes across all connected users.",
     ],
     tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "nodejs",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Supabase",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "orange-text-gradient",
-      },
-      {
-        name: "redux",
-        color: "blue-text-gradient",
-      },
+      { name: "React.js", color: "blue-text-gradient" },
+      { name: "Node.js", color: "green-text-gradient" },
+      { name: "MongoDB", color: "pink-text-gradient" },
     ],
-    image: socialSphere,
-    source_code_link: "https://github.com/himanshu8443/SocialSphere",
-    live_link: "https://socialspherex.vercel.app/",
+    image: "/pro3.png",
+    source_code_link: "#",
+    live_link: "https://omni-stack-app-90.lovable.app",
+  },
+  {
+    name: "Productivity Analytics Extension",
+    description:
+      "A Chrome extension that tracks web activity, classifies productivity, and generates analytics dashboards.",
+    features: [
+      "Created a Chrome extension to automatically track time spent on different websites.",
+      "Classified websites intelligently as productive or unproductive based on user activity.",
+      "Developed intuitive analytics dashboards to visualize personal productivity trends.",
+      "Generated detailed weekly productivity reports and securely stored user activity data.",
+    ],
+    tags: [
+      { name: "Chrome Extension API", color: "blue-text-gradient" },
+      { name: "JavaScript", color: "orange-text-gradient" },
+      { name: "MongoDB", color: "green-text-gradient" },
+    ],
+    image: "/pro4.png",
+    source_code_link: "#",
+    live_link: "https://web-zen-analytics.lovable.app",
   },
 ];
 
 const experiences = [
   {
-    title: "Frontend Developer Intern",
-    company_name: "SpeedVitals",
+    title: "IoT Domain Intern",
+    company_name: "Sairam Techno Incubator Foundation",
     icon: speedvitals,
     iconBg: "#383E56",
-    date: "Feb 2025 - April 2025",
+    date: "Duration: 30 Days",
     points: [
-      "Architected and developed the Real User Monitoring (RUM) web application from scratch using React, Vite, and Tailwind CSS.",
-      "Integrated Apache Charts to visualise complex performance datasets, providing actionable insights for business clients.",
-      "Collaborated with design and backend teams to integrate new features and enhance user experience.",
-      "Tech Stack - React, Tailwind, Vite, Apache Charts.",
+      "Completed hands-on training in IoT and App Development.",
+      "Worked with ESP32, sensors, and real-time IoT applications.",
+      "Explored mobile app connectivity for monitoring and controlling smart devices.",
+      "Assisted in conducting IoT awareness and training sessions for school students.",
+      "Developed practical knowledge of smart automation systems and connected devices.",
     ],
   },
   {
-    title: "Full Stack Developer",
-    company_name: "SpeedVitals",
-    icon: speedvitals,
-    iconBg: "#383E56",
-    date: "April 2025 - Present",
+    title: "Full Stack Development Intern",
+    company_name: "CodTech IT Solutions",
+    icon: meta,
+    iconBg: "#E6DEDD",
+    date: "Online Internship",
     points: [
-      "Spearheaded the migration of the core platform from Sails.js to Next.js, reducing page load times and improving Core Web Vitals scores.",
-      "Implemented Server-Side Rendering (SSR) and Static Site Generation (SSG), resulting in a measurable boost in SEO rankings and faster Time to First Byte (TTFB).",
+      "Gained practical experience in full-stack web development concepts.",
+      "Worked on frontend and backend development tasks.",
+      "Developed responsive web pages using modern web technologies.",
+      "Improved knowledge of database integration and web application development.",
+      "Collaborated on project-based assignments and software development workflows.",
     ],
   },
 ];
 
-const testimonials = [
+export const educationList = [
   {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+    title: "Bachelor of Technology (B.Tech) – CSBS",
+    institution_name: "Sri Sairam Engineering College, Chennai",
+    iconBg: "#383E56",
+    date: "2023 – 2027 | Current CGPA: 8.23",
+    points: [
+      "Affiliated to Anna University.",
+      "Pursuing a degree in Computer Science and Business Systems with a focus on software development, database management, Artificial Intelligence, and Internet of Things (IoT).",
+      "Actively engaged in technical projects, internships, certifications, and industry-oriented learning.",
+      "Developing strong problem-solving, programming, and analytical skills through academic and practical experiences.",
+    ],
   },
   {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+    title: "Higher Secondary Education (Class XII)",
+    institution_name: "Vivekananda Vidyalaya Matriculation Higher Secondary School, Madurantakam",
+    iconBg: "#E6DEDD",
+    date: "Completed: 2023 | Percentage: 89.1%",
+    points: [
+      "Completed higher secondary education with a strong academic foundation.",
+      "Developed analytical thinking and problem-solving abilities through Mathematics and Computer Science studies.",
+      "Actively participated in academic and co-curricular activities that enhanced communication and teamwork skills.",
+    ],
   },
 ];
+
+const achievements = [
+  {
+    title: "JAVA Full Stack with React JS & AI",
+    subtitle: "National Level Short Term Training Program - 2K24",
+    organization: "SRI SAIRAM ENGINEERING COLLEGE & Brainovision",
+    date: "Dec 2024",
+    image: "/cert1.png.jpg",
+  },
+  {
+    title: "National Level Online Quiz",
+    subtitle: "Independence Day 2025",
+    organization: "Bureau of Indian Standards (BIS)",
+    date: "Aug 2025",
+    image: "/cert2.jpg",
+  },
+  {
+    title: "Cloud Computing",
+    subtitle: "NPTEL Online Certification (58%)",
+    organization: "IIT Kharagpur",
+    date: "Jul-Oct 2025",
+    image: "/cert3.jpg",
+  },
+  {
+    title: "Coordinator - STANDARD SPECTRUM 5.0",
+    subtitle: "Certificate of Appreciation",
+    organization: "BIS - Student Chapter",
+    date: "Aug 2025",
+    image: "/cert4.png",
+  },
+  {
+    title: "Volunteer - FESTX'25",
+    subtitle: "Certificate of Recognition",
+    organization: "SRI SAIRAM ENGINEERING COLLEGE",
+    date: "Oct 2025",
+    image: "/cert5.png",
+  },
+  {
+    title: "Certificate 6",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert6.png",
+  },
+  {
+    title: "Certificate 7",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert7.png",
+  },
+  {
+    title: "Certificate 8",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert8.png",
+  },
+  {
+    title: "Certificate 9",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert9.png",
+  },
+  {
+    title: "Certificate 10",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert10.png",
+  },
+  {
+    title: "Certificate 11",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert11.png",
+  },
+  {
+    title: "Certificate 12",
+    subtitle: "Achievement",
+    organization: "",
+    date: "",
+    image: "/cert12.png",
+  },
+];
+
+const testimonials = [];
 
 export {
   services,
   technologies,
   experiences,
+  achievements,
   testimonials,
   projects,
   initialLetterIcon,

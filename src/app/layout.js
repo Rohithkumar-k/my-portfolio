@@ -12,8 +12,8 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "Himanshu Sangwan",
-  description: "Himanshu Sangwan is a full stack developer.",
+  title: "Rohithkumar",
+  description: "Rohithkumar is a full stack developer.",
 };
 
 export const viewport = {

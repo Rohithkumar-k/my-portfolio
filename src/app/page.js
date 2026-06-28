@@ -6,6 +6,8 @@ import {
   StarsCanvas,
   Tech,
   Works,
+  Education,
+  Achievements,
 } from "@/components";
 import Experience from "@/components/Experience";
 import Feedbacks from "@/components/Feedbacks";
@@ -20,11 +22,13 @@ export default function Home() {
         <div className="bg-primary relative z-[1] h-full">
           <div className="relative z-[1]">
             <About />
-            {/* <Experience /> */}
+            <Education />
             <div className="overflow-hidden">
               <Tech />
             </div>
             <Works />
+            <Experience />
+            <Achievements />
             {/* <Feedbacks /> */}
             <Contact />
           </div>

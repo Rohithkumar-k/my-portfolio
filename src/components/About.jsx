@@ -49,11 +49,7 @@ const About = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='mt-4 text-secondary text-[18px] max-w-3xl leading-[30px] font-semibold'
         >
-          I'm a skilled software developer with experience in TypeScript and
-          JavaScript, and expertise in frameworks like React, Node.js, and
-          Three.js. I'm a quick learner and collaborate closely with clients to
-          create efficient, scalable, and user-friendly solutions that solve
-          real-world problems. Let's work together to bring your ideas to life!
+          I'm an aspiring Software and Frontend Developer, currently pursuing my B.Tech in Computer Science and Business Systems. I have a strong foundation in languages like Java, C, and JavaScript, along with expertise in web technologies (HTML, CSS) and databases like PostgreSQL. Additionally, I have hands-on experience in Flutter, Internet of Things (IoT), and Artificial Intelligence. I am a quick learner, passionate about building smart, user-friendly applications that solve real-world problems. Let's collaborate to bring innovative ideas to life!
         </motion.p>
         <Image src={color_sharp} alt="color-sharp" className="absolute z-[-1] h-80 -left-60 w-screen -top-20" />
         <Image src={astronaut} alt="astronaut" className="absolute z-[-1] h-80 -right-20 animation top-28" />

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 250" width="250" height="250">
+  <rect width="250" height="250" rx="50" fill="#1e1e1e" />
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="8" dy="8" stdDeviation="3" flood-color="#000000" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  <text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" font-family="'Brush Script MT', 'Lucida Handwriting', cursive" font-weight="normal" font-size="200" fill="#ffffff" filter="url(#shadow)">R</text>
+</svg>

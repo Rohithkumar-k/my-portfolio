@@ -63,15 +63,17 @@ const ProjectCard = ({
         <HiLink size={15} />
       </h3>
       <div className="lg:flex gap-10 lg:flex-row lg:justify-between lg:items-center">
-        <Tilt className=" lg:w-[90%] lg:h-[90%] w-full h-full">
-          <div className="relative cursor-pointer flex justify-between transition-all duration-500">
-            <img
-              src={image.src}
-              alt="project_image"
-              className=" h-full w-full object-cover rounded-2xl"
-            />
-          </div>
-        </Tilt>
+        {image && (
+          <Tilt className=" lg:w-[90%] lg:h-[90%] w-full h-full">
+            <div className="relative cursor-pointer flex justify-between transition-all duration-500">
+              <img
+                src={image?.src || image}
+                alt="project_image"
+                className=" h-full w-full object-cover rounded-2xl"
+              />
+            </div>
+          </Tilt>
+        )}
         <div className="flex sm:flex lg:flex-col gap-8 mt-3">
           <motion.div
             ref={refLiveLink}
@@ -156,7 +158,7 @@ const Works = () => {
     <>
       <div className="relative">
         <div>
-          <p id="work" className={`${styles.sectionSubText} `}>
+          <p className={`${styles.sectionSubText} `}>
             My work
           </p>
           <h2 className={`${styles.sectionHeadText}`}>Projects.</h2>
@@ -187,4 +189,4 @@ const Works = () => {
   );
 };
 
-export default SectionWrapper(Works, "");
+export default SectionWrapper(Works, "projects");
